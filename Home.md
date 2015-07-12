@@ -6,5 +6,5 @@
 * checkpointy
 * zkratky pro zkušené hráče, do pozdějších iterací
 * bloky, ze kterých se skáče jinak
-** délka podržení určí sílu skoku, jako natažení gumičky praku
+  * délka podržení určí sílu skoku, jako natažení gumičky praku
 * po puštění čudlíku už nefunguje zvětšování horizontální rychlosti
