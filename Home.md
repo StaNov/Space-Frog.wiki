@@ -1,3 +1,7 @@
+### Části
+* Příběhová - s odkrýváním nových možností, pevně definované levely, checkpointy
+* Survival - konstantně rychle se pohybující kamera, znáročňující se prostředí
+
 ### Inbox
 
 * skryté lokace
