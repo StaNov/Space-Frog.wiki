@@ -2,6 +2,8 @@
 * Příběhová - s odkrýváním nových možností, pevně definované levely, checkpointy
 * Survival - konstantně rychle se pohybující kamera, znáročňující se prostředí
 
+Survival bude jednodušší na počáteční implementaci, takže začnu tou.
+
 ### Inbox
 
 * skryté lokace
