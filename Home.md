@@ -18,5 +18,6 @@ Survival bude jednodušší na počáteční implementaci, takže začnu tou.
 * po puštění čudlíku už nefunguje zvětšování horizontální rychlosti
 * nepřátelé, kterým je potřeba se vyhnout / zabít je
 * použít Platform Effector pro zastavování
+* časomíra, žebříčky podle rychlosti
 
 ![](https://cloud.githubusercontent.com/assets/4697446/8832649/8613e6a4-30aa-11e5-8513-8a4beee1bc13.jpg)
