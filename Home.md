@@ -6,6 +6,13 @@
 
 Survival bude jednodušší na počáteční implementaci, takže začnu tou.
 
+### Výstupy z testování
+
+* Rozmanitější pohyb nahoru dolů, v prvním levelu jenom dolu
+* První levely krátké a jednoduché, aby mel člověk pocit postupu
+* Ujasnit na začátku co je cílem - proč mám skákat doprava? Kořist, kterou musím chytit? Kořist by v rychlostních úrovních mohla hýbat kamerou dopředu
+* Zvýraznit důvod smrti
+
 ### Inbox
 
 * skryté lokace
