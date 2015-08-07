@@ -26,5 +26,6 @@ Survival bude jednodušší na počáteční implementaci, takže začnu tou.
 * nepřátelé, kterým je potřeba se vyhnout / zabít je
 * použít Platform Effector pro zastavování
 * časomíra, žebříčky podle rychlosti
+* loading dalšího levelu - nápis přes obrazovku
 
 ![](https://cloud.githubusercontent.com/assets/4697446/8832649/8613e6a4-30aa-11e5-8513-8a4beee1bc13.jpg)
