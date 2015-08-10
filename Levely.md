@@ -2,18 +2,19 @@ V každém levelu by měly být obsaženy překážky ve stylu z levelů předch
 
 ## Level 1
 
-* představení skákání - zmáčku mezerník, skáču doprava
-* skákání dolů z kopce
-* první skok do kopce - žába vyskočí s nejkratšejc zmáčknutým mezerníkem na schůdek o výšce 1 čtverce
+* **nové:** představení skákání - zmáčku mezerník, skáču doprava
+* **nové:** skákání dolů z kopce
+* **nové:** první skok do kopce - žába vyskočí s nejkratšejc zmáčknutým mezerníkem na schůdek o výšce 1 čtverce
 
 ## Level 2
 
-* skákání do výšky - čím dýl držím, tím výš žába vyskočí - výskok na vyšší překážky
+* **nové:** skákání do výšky - čím dýl držím, tím výš žába vyskočí - výskok na vyšší překážky
 
 ## Level 3
 
-* checkpointy
-* přeskakování přes propasti
+* **nové:** checkpointy
+* **nové:** přeskakování přes propasti
+* náročnější skákání do výšky
 
 
 ## Inbox
