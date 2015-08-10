@@ -19,3 +19,7 @@ V dalších iteracích budou přidány levely na rychlost - obrazovka se posunuj
 * **nové:** checkpointy
 * **nové:** přeskakování přes propasti
 * náročnější skákání do výšky
+
+## Další levely
+
+* nepřátelé, které je potřeba zničit/obejít (pořád dokola opakovaný level, který běží až do zabití nepřítele?)
