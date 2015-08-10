@@ -1,5 +1,7 @@
 V každém levelu by měly být obsaženy překážky ve stylu z levelů předchozích a nějaké nové.
 
+První levely budou krátké, aby měl člověk pocit postupu.
+
 ## Level 1
 
 * **nové:** představení skákání - zmáčku mezerník, skáču doprava
