@@ -1,10 +1,10 @@
-![](https://cloud.githubusercontent.com/assets/4697446/8832647/8606b60a-30aa-11e5-8b56-dacabdbd4ab2.jpg)
+### Smysl
 
-### Části
-* Příběhová - s odkrýváním nových možností, pevně definované levely, checkpointy
-* Survival - konstantně rychle se pohybující kamera, znáročňující se prostředí
+Pocvičit se v programování her vrámci seberealizace a nabírání širších zkušeností.
 
-Survival bude jednodušší na počáteční implementaci, takže začnu tou.
+### Cíl
+
+Vyrobit hru ovládanou jedním tlačítkem. Bude obsahovat pět statických levelů. Bude umístěná na webu ke stažení na itch.io. Má udělané zvukové efekty a hudbu v pozadí. Je lokalizovaná do češtiny a angličtiny. Je optimalizovaná pro speed-running. Otestovalo ji naživo pět lidí s pozitivním ohlasem. Funguje na Win a Linuxu.
 
 ### Výstupy z testování
 
