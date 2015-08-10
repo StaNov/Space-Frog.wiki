@@ -2,6 +2,8 @@ V každém levelu by měly být obsaženy překážky ve stylu z levelů předch
 
 První levely budou krátké, aby měl člověk pocit postupu.
 
+V dalších iteracích budou přidány levely na rychlost - obrazovka se posunuje konstantní rychlostí a hráč musí utíkat co to de :)
+
 ## Level 1
 
 * **nové:** představení skákání - zmáčku mezerník, skáču doprava
