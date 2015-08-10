@@ -23,3 +23,4 @@ V dalších iteracích budou přidány levely na rychlost - obrazovka se posunuj
 ## Další levely
 
 * nepřátelé, které je potřeba zničit/obejít (pořád dokola opakovaný level, který běží až do zabití nepřítele?)
+* do posledního levelu dat zabijácké překážky :)
